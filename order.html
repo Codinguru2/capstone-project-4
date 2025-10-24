@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order - UniNosh</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <h1>Place Your Order</h1>
+    <p>Choose your favorite meals and get them delivered fast!</p>
+  </header>
+
+  <!-- Order Form -->
+  <section id="order-section">
+    <form>
+      <label>Choose Vendor:</label><br>
+      <select>
+        <option>T Spices Kitchen vendor</option>
+        <option>Chow-arma vendor</option>
+        <option>Dang!!! Chills & Drinks vendor</option>
+        <option>Harmburger</option>
+      </select><br><br>
+
+      <label>Meal Name:</label><br>
+      <input type="text" placeholder="Enter meal name" /><br><br>
+
+      <label>Delivery Address:</label><br>
+      <input type="text" placeholder="Hostel or Location" /><br><br>
+
+    </form>
+  </section>
+<h2>Porpular Meals Now</h2>
+  <!-- Food Menu -->
+  <section class="menu">
+    <div class="food-item">
+      <img src="dunkin donut.jpg" alt="Donut" />
+      <h3>Donut</h3>
+      <p>₦1500</p>
+      <button class="add-btn" onclick="addToCart(this)">Add to Cart x0</button>
+    </div>
+
+    <div class="food-item">
+      <img src="swaemsm.jpg" alt="Shawarma" />
+      <h3>Shawarma</h3>
+      <p>₦2000</p>
+      <button class="add-btn" onclick="addToCart(this)">Add to Cart x0</button>
+    </div>
+
+    <div class="food-item">
+      <img src="jollof rice.jpg" alt="Jollof Rice" />
+      <h3>Jollof Rice</h3>
+      <p>₦1200</p>
+      <button class="add-btn" onclick="addToCart(this)">Add to Cart x0</button>
+    </div>
+  </section>
+
+</section>
+<!-- Food Section -->
+  <section class="menu-section">
+    <div class="section-header">
+      <h2>Food</h2>
+      <a href="#" class="view-all">View All →</a>
+    </div>
+
+    <div class="menu-grid">
+      <!-- Item 1 -->
+      <div class="menu-item">
+        <img src="jollof and chic.jpg" alt="Jollof rice">
+        <h3>Jollof rice and chicken</h3>
+        <p>Spicy, delicious party jollof and chicken with optional plantain and salad toppings.</p>
+        <button class="add-btn" onclick="addToCart(this)">Add to Cart x0</button>
+        <div class="stars">★★★★★</div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="menu-item">
+        <img src="y and egg.jpg" alt="Yam and egg sauce">
+        <h3>Yam and egg sauce</h3>
+        <p>New white yam and egg sauce with optional vegetables.</p>
+        <button class="add-btn" onclick="addToCart(this)">Add to Cart x0</button>
+        <div class="stars">★★★★☆</div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="menu-item">
+        <img src="amala ewedu.jpg" alt="Amala and Ewedu">
+        <h3>Amala and Ewedu</h3>
+        <p>Soft, fluffy yam flour with ewedu and assorted meat.</p>
+    <button class="add-btn" onclick="addToCart(this)">Add to Cart x0</button>
+        <div class="stars">★★★★★</div>
+      </div>
+
+      <!-- Item 4 -->
+      <div class="menu-item">
+        <img src="your fada rice.jpg" alt="Ofada rice">
+        <h3>Ofada Rice</h3>
+        <p>Local rice delicacy with spicy tomato stew and optional proteins.</p>
+       <button class="add-btn" onclick="addToCart(this)">Add to Cart x0</button>
+        <div class="stars">★★★★★</div>
+      </div>
+
+      <!-- Item 5 -->
+      <div class="menu-item">
+        <img src="kebab.jpg" alt="Kebabs">
+        <h3>Kebabs</h3>
+        <p>Skewered marinated meat with veggies and choice of protein.</p>
+        <button class="add-btn" onclick="addToCart(this)">Add to Cart x0</button>
+        <div class="stars">★★★★★</div>
+      </div>
+
+      <!-- Item 6 -->
+      <div class="menu-item">
+        <img src="fried rice.jpg" alt="Fried rice">
+        <h3>Fried Rice</h3>
+        <p>Parboiled rice stir-fried with fresh vegetables and natural flavors.</p>
+        <button class="add-btn" onclick="addToCart(this)">Add to Cart x0</button>
+        <div class="stars">★★★★★</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Drinks Section -->
+  <section class="menu-section">
+    <div class="section-header">
+      <h2>Drinks</h2>
+      <a href="#" class="view-all">View All →</a>
+    </div>
+
+    <div class="menu-grid">
+      <div class="menu-item">
+        <img src="zobo.jpg" alt="Zobo">
+        <h3>Zobo</h3>
+        <p>African hibiscus tea sweetened with fruits and spices including cucumbers.</p>
+        <button class="add-btn" onclick="addToCart(this)">Add to Cart x0</button>
+        <div class="stars">★★★★★</div>
+      </div>
+
+      <div class="menu-item">
+        <img src="tigernut.jpg" alt="Tigernut milk">
+        <h3>Tigernut Milk</h3>
+        <p>Cold </p>
+        <button class="add-btn" onclick="addToCart(this)">Add to Cart x0</button>
+        <div class="stars">★★★★☆</div>
+      </div>
+
+      <div class="menu-item">
+        <img src="millkshakes.jpg" alt="Strawberry milkshake">
+        <h3>Strawberry Milkshake</h3>
+        <p>Rich blend of milk, fruits, and berries with condensed milk for sweetness.</p>
+        <button class="add-btn" onclick="addToCart(this)">Add to Cart x0</button>
+        <div class="stars">★★★★★</div>
+      </div>
+    </div>
+   
+    </div>
+  </section>
+  <!-- Checkout Section -->
+<section id="cart-section" style="text-align: center; margin: 20px;">
+  <button class="checkout-btn" onclick="checkout()">Checkout</button>
+  <div id="cart-summary" style="display: none; margin-top: 20px;"></div>
+  <footer>
+    <p>© 2025 UniNosh | Fast, Fresh & On Campus</p>
+  </footer>
+
+  <script>
+    function addToCart(button) {
+      let text = button.innerText;
+      let match = text.match(/x(\d+)/);
+      let count = match ? parseInt(match[1]) : 0;
+      count++;
+      button.innerText = `add to cart x${count}`;
+
+    }
+  </script>
+</body>
+</html>
